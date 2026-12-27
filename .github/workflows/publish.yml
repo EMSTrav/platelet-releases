@@ -1,0 +1,27 @@
+# Makes a release of what comes to the branch `publish`: Platelet-Setup.exe, SHA256SUMS and SHA256SUMS.sig in the folder `files`.
+# Only what has a signature that Platelet itself would take becomes one.
+name: publish
+on:
+  push:
+    branches: [publish]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: |
+          cd files
+          openssl pkeyutl -verify -pubin -inkey ../key.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig
+          sha256sum --check --strict <(grep -v '^#' SHA256SUMS)
+          grep -q '  Platelet-Setup.exe$' SHA256SUMS
+          version=$(sed -n '1s/^# version \([0-9]*\.[0-9]*\.[0-9]*\)$/\1/p' SHA256SUMS)
+          test -n "$version"
+          gh release create "v$version" --target main --latest --title "Platelet $version" --notes-file ../notes.md Platelet-Setup.exe SHA256SUMS SHA256SUMS.sig
+          gh api -X DELETE "repos/$GH_REPO/git/refs/heads/publish"
