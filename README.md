@@ -1,13 +1,33 @@
 <p align="center">
-  <a href="https://platelet.wilkerson.app"><img src="img/banner.png" alt="Platelet: no Chromium in its blood"></a>
+  <a href="https://platelet.wilkerson.app"><img src="img/banner.png" alt="Platelet, the browser for video"></a>
 </p>
 
 <h3 align="center"><a href="https://github.com/EMSTrav/platelet-releases/releases/latest/download/Platelet-Setup.exe">Download for Windows</a></h3>
-<p align="center">Free. 64-bit Windows 10 and 11, about 17 MB.<br><a href="https://platelet.wilkerson.app">Website</a> · <a href="https://github.com/EMSTrav/platelet-releases/releases">All versions</a> · <a href="https://github.com/EMSTrav/platelet-releases/issues">Report a problem</a></p>
+<p align="center">Free. 64-bit Windows 10 and 11, about 22 MB.<br><a href="https://platelet.wilkerson.app">Website</a> · <a href="https://github.com/EMSTrav/platelet-releases/releases">All versions</a> · <a href="https://github.com/EMSTrav/platelet-releases/issues">Report a problem</a></p>
 
-![A new tab in Platelet, with tabs and bookmarks along the top](img/window.webp)
+![The film Big Buck Bunny playing in Platelet](img/film.webp)
+<sub>Big Buck Bunny, © 2008 Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)</sub>
 
-Platelet is a web browser with an engine of its own, written from scratch in [Blood](https://blood-lang.org). There is no Chromium in it.
+Platelet is a free web browser that puts video first: YouTube without the ads, and your own films in H.265 and MKV. Its
+engine is written from scratch in [Blood](https://blood-lang.org). There is no Chromium in it.
+
+## What it plays
+
+| Plays | Good to know |
+|---|---|
+| H.264, VP9, AV1 | What the web and YouTube send |
+| H.265 (HEVC), 8 and 10 bit, up to 4096 x 2304 | On Windows with Microsoft's HEVC Video Extensions, which many PCs already have. Settings, About says whether it plays on yours |
+| HDR10 and HLG in H.265 | The colors are fitted to a normal screen. It isn't real HDR |
+| AC-3 and E-AC-3 sound (Dolby Digital and Dolby Digital Plus) | Mixed to stereo |
+| MKV files | As they are |
+| **Not** Netflix and other copy-protected video | Platelet has no licensed copy protection |
+
+AV1, HDR, AC-3, and the newest fixes for MKV and for heavy 4K films came out on December 28 and 29, 2026. They haven't been confirmed on
+Windows yet, so [tell us about a film that won't play](https://github.com/EMSTrav/platelet-releases/issues).
+
+Have a Pley server? The more Platelet plays by itself, the less your server has to convert.
+
+## What else is in it
 
 - **Ads and trackers left out** from the first page.
 - **Chrome's shortcuts.** Your hands already know them.
@@ -26,7 +46,7 @@ Platelet is a web browser with an engine of its own, written from scratch in [Bl
 
 - **Windows will warn you.** The installer isn't signed with a paid certificate, so Windows doesn't know who made it. Choose "More info", then "Run anyway".
 - **It needs a processor with AVX2**, which most made since 2015 have. It doesn't need administrator rights.
-- **Not in yet:** extensions, sync, and copy-protected video such as Netflix. Some sites look wrong or refuse to work.
+- **Not in yet:** extensions, sync, copy-protected video such as Netflix, real HDR and surround sound. Some sites look wrong or refuse to work.
 
 ## Updates
 
