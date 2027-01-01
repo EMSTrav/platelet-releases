@@ -24,9 +24,6 @@ Platelet is a free web browser for your own films and music, from your own serve
 | **Not** WMV and ProRes films | You hear them, but there is no picture yet |
 | **Not** Netflix and other copy-protected video | Platelet has no licensed copy protection |
 
-DTS, TrueHD, Apple Lossless, MPEG-2, Xvid, WMA, AIFF, surround sound in Atmos headphones and loading two minutes ahead arrive with version
-0.7.1, which comes out next.
-
 Found a file that won't play? [Tell us](https://github.com/EMSTrav/platelet-releases/issues).
 
 Have a Pley server? The more Platelet plays by itself, the less your server has to convert. Films load up to two minutes ahead. No server? Type
@@ -47,7 +44,7 @@ the path of a folder into the address bar and pick a file.
 ## Before you install
 
 > [!WARNING]
-> This is an early version, and nobody outside the project has reviewed its security. Keep using your present browser for banking and other
+> Platelet is in alpha, and nobody outside the project has reviewed its security. Keep using your present browser for banking and other
 > important accounts.
 
 - **Windows will warn you.** The installer isn't signed with a paid certificate, so Windows doesn't know who made it. Choose "More info", then "Run anyway".
