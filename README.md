@@ -8,8 +8,10 @@
 ![The film Big Buck Bunny playing in Platelet](img/film.webp)
 <sub>Big Buck Bunny, © 2008 Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)</sub>
 
-**Films with DTS or TrueHD sound stay silent in Chrome, Edge and Firefox. In Platelet, you hear them.** It's a free web browser for your own films
-and music, from your own server or a folder on your PC. Its engine is written from scratch in
+**Films with DTS or TrueHD sound stay silent in Chrome, Edge and Firefox. In Platelet, you hear them from your own local media
+or a Pley server.**
+
+Platelet is a free web browser for your own films and music. Its engine is written from scratch in
 [Blood](https://blood-lang.org). There is no Chromium in it.
 
 ## What the others don't play
