@@ -8,8 +8,22 @@
 ![The film Big Buck Bunny playing in Platelet](img/film.webp)
 <sub>Big Buck Bunny, © 2008 Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)</sub>
 
-Platelet is a free web browser for your own films and music, from your own server or a folder on your PC. Its engine is written from scratch in
+**Films with DTS or TrueHD sound stay silent in Chrome, Edge and Firefox. In Platelet, you hear them.** It's a free web browser for your own films
+and music, from your own server or a folder on your PC. Its engine is written from scratch in
 [Blood](https://blood-lang.org). There is no Chromium in it.
+
+## What the others don't play
+
+| Platelet plays | Chrome 159, Edge 159 and Firefox 162 |
+|---|---|
+| Films with DTS sound, up to 5.1. Of DTS-HD, the part that every DTS player knows | The picture, without sound |
+| Films with Dolby TrueHD sound, up to 7.1, without loss | The picture, without sound |
+| Xvid and DivX 5 films in AVI files | No |
+| MPEG-2 films in VOB files | No |
+| Apple Lossless and AIFF music | No |
+| WMA 1 and 2 music | No |
+
+We opened the same files in the other three on Windows in December 2026.
 
 ## What it plays
 
